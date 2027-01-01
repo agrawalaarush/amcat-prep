@@ -3,7 +3,7 @@
 // Time: O(1)
 
 public class TwoDigitEven{
-    public static void main(String args[]){
+    public static void main(String[] args){
         int n = 25;
         boolean ans = n >= 10 && n < 100 && n % 2 == 0; 
         System.out.println(ans);
